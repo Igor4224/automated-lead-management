@@ -1,0 +1,8 @@
+
+.env
+.env.*
+!.env.example
+node_modules/
+credentials/
+*.log
+.n8n/
